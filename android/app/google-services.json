@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "203096410573",
+    "project_id": "login-signup-app-d0a30",
+    "storage_bucket": "login-signup-app-d0a30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203096410573:android:48e58945b039ac43aadc84",
+        "android_client_info": {
+          "package_name": "com.example.login_register_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlJezaO6s_NnqGo-A7RYq26TUUSpTlut8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
